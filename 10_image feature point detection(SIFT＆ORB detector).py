@@ -8,7 +8,7 @@ import numpy as np
 # 把下面两条路径改成你电脑上的实际路径
 IMAGE_PATHS = [
     Path(r"E:\Desktop\computer_vision_experient\images\calib\left\left01.jpg"),
-    Path(r"E:\Desktop\computer_vision_experient\images\harmadik2.jpg"),
+    Path(r"E:\Desktop\computer_vision_experient\images\aloeL.jpg"),
 ]
 
 
