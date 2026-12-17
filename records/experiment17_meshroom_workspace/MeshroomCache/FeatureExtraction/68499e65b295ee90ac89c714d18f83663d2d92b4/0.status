@@ -1,0 +1,18 @@
+{
+    "status": "ERROR",
+    "execMode": "LOCAL",
+    "nodeName": "FeatureExtraction_1",
+    "nodeType": "FeatureExtraction",
+    "packageName": "aliceVision",
+    "packageVersion": null,
+    "graph": "",
+    "commandLine": "aliceVision_featureExtraction  --input \"E:/Desktop/computer_vision_experient/records/experiment17_meshroom_workspace/MeshroomCache/CameraInit/0cbe2b28950454c00aff2c700c081da75d2557a9/cameraInit.sfm\" --masksFolder \"\" --maskExtension png --maskInvert False --describerTypes sift,akaze --describerPreset low --describerQuality low --contrastFiltering GridSort --gridFiltering True --workingColorSpace no_conversion --forceCpuExtraction True --maxThreads 0 --verboseLevel info --output \"E:/Desktop/computer_vision_experient/records/experiment17_meshroom_workspace/MeshroomCache/FeatureExtraction/68499e65b295ee90ac89c714d18f83663d2d92b4\" --rangeStart 0 --rangeSize 40",
+    "env": null,
+    "startDateTime": "2026-12-16 20:32:16.818035",
+    "endDateTime": "",
+    "elapsedTime": 0,
+    "hostname": "X1nDon9-LAPTOP",
+    "sessionUid": "1d80c424-f94c-11f1-882b-580205a05869",
+    "returnCode": 3221226505,
+    "elapsedTimeStr": "0:00:00"
+}

@@ -1,0 +1,41 @@
+[2026-12-16 20:34:10.356640] [0x000046f4] [trace]   Embedded OCIO configuration file: 'D:\Meshroom-2023.3.0-win64\Meshroom-2023.3.0\aliceVision/share/aliceVision/config.ocio' found.
+Program called with the following parameters:
+ * allowSingleView = 1
+ * allowedCameraModels = "pinhole,radial1,radial3,brown,fisheye4,fisheye1,3deanamorphic4,3deradial4,3declassicld"
+ * colorProfileDatabase = "" (default)
+ * defaultCameraModel = "" (default)
+ * defaultFieldOfView = 45
+ * defaultFocalLength = -1 (default)
+ * defaultFocalRatio = 1 (default)
+ * defaultOffsetX = 0 (default)
+ * defaultOffsetY = 0 (default)
+ * errorOnMissingColorProfile = 1 (default)
+ * groupCameraFallback =  Unknown Type "enum EGroupCameraFallback"
+ * imageFolder = "" (default)
+ * input = "E:/Desktop/computer_vision_experient/records/experiment17_meshroom_workspace/MeshroomCache/CameraInit/f833681c048a81e6936723065e5dae16cb1df771/viewpoints.sfm"
+ * lensCorrectionProfileInfo = "${ALICEVISION_LENS_PROFILE_INFO}"
+ * lensCorrectionProfileSearchIgnoreCameraModel = 1
+ * maxCoresAvailable =  Unknown Type "unsigned int" (default)
+ * maxMemoryAvailable = 18446744073709551615 (default)
+ * output = "E:/Desktop/computer_vision_experient/records/experiment17_meshroom_workspace/MeshroomCache/CameraInit/f833681c048a81e6936723065e5dae16cb1df771/cameraInit.sfm"
+ * rawColorInterpretation =  Unknown Type "enum aliceVision::image::ERawColorInterpretation"
+ * sensorDatabase = "D:\Meshroom-2023.3.0-win64\Meshroom-2023.3.0\aliceVision\share\aliceVision\cameraSensors.db"
+ * verboseLevel = "info"
+ * viewIdMethod =  Unknown Type "enum aliceVision::sfmDataIO::EViewIdMethod"
+ * viewIdRegex = ".*?(\d+)" (default)
+
+Hardware : 
+	Detected core count : 12
+	OpenMP will use 12 cores
+	Detected available memory : 16881 Mo
+
+[20:34:10.372766][info] 0 profile(s) stored in the LCP database.
+[20:34:10.394290][info] CameraInit report:
+	- # Views: 3
+	   - # with focal length initialization (from metadata): 3
+	   - # without metadata: 0
+	   - # with DCP color calibration (raw images only): 0
+	   - # with LCP lens distortion initialization: 0
+	   - # with LCP vignetting calibration: 0
+	   - # with LCP chromatic aberration correction models: 0
+	- # Cameras Intrinsics: 1

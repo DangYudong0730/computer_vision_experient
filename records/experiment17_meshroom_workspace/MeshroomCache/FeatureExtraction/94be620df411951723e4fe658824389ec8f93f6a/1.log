@@ -1,0 +1,66 @@
+[2026-12-16 20:31:41.077685] [0x0000785c] [trace]   Embedded OCIO configuration file: 'D:\Meshroom-2023.3.0-win64\Meshroom-2023.3.0\aliceVision/share/aliceVision/config.ocio' found.
+Program called with the following parameters:
+ * contrastFiltering =  Unknown Type "enum aliceVision::feature::EFeatureConstrastFiltering"
+ * describerPreset =  Unknown Type "enum aliceVision::feature::EImageDescriberPreset"
+ * describerQuality =  Unknown Type "enum aliceVision::feature::EFeatureQuality"
+ * describerTypes = "sift,akaze"
+ * forceCpuExtraction = 1
+ * gridFiltering = 1
+ * input = "E:/Desktop/computer_vision_experient/records/experiment17_meshroom_workspace/MeshroomCache/CameraInit/0cbe2b28950454c00aff2c700c081da75d2557a9/cameraInit.sfm"
+ * maskExtension = "png"
+ * maskInvert = 0
+ * masksFolder = ""
+ * maxCoresAvailable =  Unknown Type "unsigned int" (default)
+ * maxMemoryAvailable = 18446744073709551615 (default)
+ * maxNbFeatures = 0 (default)
+ * maxThreads = 0
+ * output = "E:/Desktop/computer_vision_experient/records/experiment17_meshroom_workspace/MeshroomCache/FeatureExtraction/94be620df411951723e4fe658824389ec8f93f6a"
+ * rangeSize = 40
+ * rangeStart = 40
+ * relativePeakThreshold = 0.02 (default)
+ * verboseLevel = "info"
+ * workingColorSpace =  Unknown Type "enum aliceVision::image::EImageColorSpace"
+
+Hardware : 
+	Detected core count : 12
+	OpenMP will use 12 cores
+	Detected available memory : 16344 Mo
+
+[20:31:41.080209][info] CUDA-Enabled GPU.
+Device information:
+	- id:                      0
+	- name:                    NVIDIA GeForce RTX 5050 Laptop GPU
+	- compute capability:      12.0
+	- clock frequency (kHz):   1800000
+	- total device memory:     8123 MB 
+	- device memory available: 7058 MB 
+	- per-block shared memory: 49152
+	- warp size:               32
+	- max threads per block:   1024
+	- max threads per SM(X):   1536
+	- max block sizes:         {1024,1024,64}
+	- max grid sizes:          {2147483647,65535,65535}
+	- max 2D array texture:    {131072,65536}
+	- max 3D array texture:    {16384,16384,16384}
+	- max 2D linear texture:   {131072,65000,2097120}
+	- max 2D layered texture:  {32768,32768,2048}
+	- number of SM(x)s:        20
+	- registers per SM(x):     65536
+	- registers per block:     65536
+	- concurrent kernels:      yes
+	- mapping host memory:     yes
+	- unified addressing:      yes
+	- texture alignment:       512 byte
+	- pitch alignment:         32 byte
+CUDA build version: 11.6
+0
+[20:31:41.432843][info] Supported CUDA-Enabled GPU detected.
+[20:31:41.432843][info] Job max memory consumption for one image: 1667 MB
+[20:31:41.432843][info] Memory information: 
+	- Total RAM:     31.6052 GB
+	- Free RAM:      15.8478 GB
+	- Available RAM: 15.8478 GB
+	- Total swap:    131072 GB
+	- Free swap:     131011 GB
+[20:31:41.432843][info] Max number of threads regarding memory usage: 8
+[20:31:41.432843][info] # threads for extraction: 7

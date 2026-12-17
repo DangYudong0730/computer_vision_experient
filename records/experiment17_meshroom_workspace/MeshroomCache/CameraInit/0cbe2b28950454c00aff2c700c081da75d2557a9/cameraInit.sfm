@@ -1,0 +1,652 @@
+{
+    "version": [
+        "1",
+        "2",
+        "6"
+    ],
+    "views": [
+        {
+            "viewId": "32223923",
+            "poseId": "32223923",
+            "frameId": "18",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0018.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:18:40",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "67459266",
+            "poseId": "67459266",
+            "frameId": "17",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0017.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:18:35",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "85130141",
+            "poseId": "85130141",
+            "frameId": "41",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0041.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:50:41",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "93321595",
+            "poseId": "93321595",
+            "frameId": "12",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0012.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:18:08",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "120129172",
+            "poseId": "120129172",
+            "frameId": "11",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0011.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:18:03",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "121993769",
+            "poseId": "121993769",
+            "frameId": "14",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0014.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:18:18",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "154402479",
+            "poseId": "154402479",
+            "frameId": "15",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0015.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:18:24",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "169818070",
+            "poseId": "169818070",
+            "frameId": "37",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0037.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:49:44",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "202927666",
+            "poseId": "202927666",
+            "frameId": "22",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0022.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:19:01",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "213625762",
+            "poseId": "213625762",
+            "frameId": "13",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0013.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:18:13",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "266848959",
+            "poseId": "266848959",
+            "frameId": "16",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0016.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:18:29",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "472069487",
+            "poseId": "472069487",
+            "frameId": "9",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0009.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:17:53",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "491252715",
+            "poseId": "491252715",
+            "frameId": "26",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0026.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:19:22",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "525491715",
+            "poseId": "525491715",
+            "frameId": "42",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0042.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:51:36",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "558099967",
+            "poseId": "558099967",
+            "frameId": "30",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0030.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:19:44",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "567913777",
+            "poseId": "567913777",
+            "frameId": "21",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0021.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:18:56",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "603822388",
+            "poseId": "603822388",
+            "frameId": "34",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0034.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:49:29",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "640345370",
+            "poseId": "640345370",
+            "frameId": "43",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0043.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:51:42",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "661622504",
+            "poseId": "661622504",
+            "frameId": "20",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0020.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:18:51",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "671883229",
+            "poseId": "671883229",
+            "frameId": "35",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0035.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:49:34",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "687199723",
+            "poseId": "687199723",
+            "frameId": "33",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0033.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:49:23",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "734093365",
+            "poseId": "734093365",
+            "frameId": "39",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0039.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:49:55",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "839268047",
+            "poseId": "839268047",
+            "frameId": "38",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0038.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:49:50",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "863839090",
+            "poseId": "863839090",
+            "frameId": "32",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0032.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:49:18",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "864896992",
+            "poseId": "864896992",
+            "frameId": "31",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0031.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:19:50",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "870347192",
+            "poseId": "870347192",
+            "frameId": "47",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0047.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:52:03",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "926868152",
+            "poseId": "926868152",
+            "frameId": "23",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0023.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:19:06",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "1058204589",
+            "poseId": "1058204589",
+            "frameId": "25",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0025.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:19:17",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "1112079355",
+            "poseId": "1112079355",
+            "frameId": "29",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0029.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:19:39",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "1119776090",
+            "poseId": "1119776090",
+            "frameId": "28",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0028.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:19:33",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "1184214705",
+            "poseId": "1184214705",
+            "frameId": "36",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0036.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:49:39",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "1260392593",
+            "poseId": "1260392593",
+            "frameId": "46",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0046.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:51:58",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "1311009511",
+            "poseId": "1311009511",
+            "frameId": "45",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0045.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:51:52",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "1343567088",
+            "poseId": "1343567088",
+            "frameId": "2",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0002.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:17:15",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "1389041624",
+            "poseId": "1389041624",
+            "frameId": "1",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0001.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:17:10",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "1428661861",
+            "poseId": "1428661861",
+            "frameId": "3",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0003.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:17:21",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "1463388933",
+            "poseId": "1463388933",
+            "frameId": "44",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0044.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:51:47",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "1475215769",
+            "poseId": "1475215769",
+            "frameId": "7",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0007.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:17:42",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "1650808646",
+            "poseId": "1650808646",
+            "frameId": "27",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0027.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:19:28",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "1661033002",
+            "poseId": "1661033002",
+            "frameId": "4",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0004.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:17:26",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "1666440882",
+            "poseId": "1666440882",
+            "frameId": "10",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0010.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:17:58",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "1765420854",
+            "poseId": "1765420854",
+            "frameId": "19",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0019.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:18:45",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "1854434347",
+            "poseId": "1854434347",
+            "frameId": "24",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0024.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:19:12",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "1895834274",
+            "poseId": "1895834274",
+            "frameId": "40",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0040.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:50:36",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "1960674283",
+            "poseId": "1960674283",
+            "frameId": "6",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0006.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:17:37",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "2013866510",
+            "poseId": "2013866510",
+            "frameId": "8",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0008.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:17:48",
+                "oiio:ColorSpace": "sRGB"
+            }
+        },
+        {
+            "viewId": "2098503725",
+            "poseId": "2098503725",
+            "frameId": "5",
+            "intrinsicId": "1718037718",
+            "path": "E:\/Desktop\/computer_vision_experient\/images\/三维重建数据集\/原始数据集\/templeR0005.png",
+            "width": "640",
+            "height": "480",
+            "metadata": {
+                "DateTime": "2005:09:01 22:17:32",
+                "oiio:ColorSpace": "sRGB"
+            }
+        }
+    ],
+    "intrinsics": [
+        {
+            "intrinsicId": "1718037718",
+            "width": "640",
+            "height": "480",
+            "sensorWidth": "36",
+            "sensorHeight": "24",
+            "serialNumber": "E:\/Desktop\/computer_vision_experient\/images",
+            "type": "radial3",
+            "initializationMode": "unknown",
+            "initialFocalLength": "-1",
+            "focalLength": "43.45584412271571",
+            "pixelRatio": "1",
+            "pixelRatioLocked": "true",
+            "principalPoint": [
+                "0",
+                "0"
+            ],
+            "distortionInitializationMode": "none",
+            "distortionParams": [
+                "0",
+                "0",
+                "0"
+            ],
+            "undistortionOffset": [
+                "0",
+                "0"
+            ],
+            "undistortionParams": "",
+            "locked": "false"
+        }
+    ]
+}

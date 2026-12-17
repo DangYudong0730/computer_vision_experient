@@ -1,0 +1,18 @@
+{
+    "status": "SUCCESS",
+    "execMode": "LOCAL",
+    "nodeName": "CameraInit_1",
+    "nodeType": "CameraInit",
+    "packageName": "aliceVision",
+    "packageVersion": null,
+    "graph": "",
+    "commandLine": "aliceVision_cameraInit  --sensorDatabase \"D:\\Meshroom-2023.3.0-win64\\Meshroom-2023.3.0\\aliceVision\\share\\aliceVision\\cameraSensors.db\" --lensCorrectionProfileInfo \"${ALICEVISION_LENS_PROFILE_INFO}\" --lensCorrectionProfileSearchIgnoreCameraModel True --defaultFieldOfView 45.0 --groupCameraFallback folder --allowedCameraModels pinhole,radial1,radial3,brown,fisheye4,fisheye1,3deanamorphic4,3deradial4,3declassicld --rawColorInterpretation LibRawWhiteBalancing --viewIdMethod metadata --verboseLevel info --output \"E:/Desktop/computer_vision_experient/records/experiment17_meshroom_workspace/MeshroomCache/CameraInit/f833681c048a81e6936723065e5dae16cb1df771/cameraInit.sfm\" --allowSingleView 1 --input \"E:/Desktop/computer_vision_experient/records/experiment17_meshroom_workspace/MeshroomCache/CameraInit/f833681c048a81e6936723065e5dae16cb1df771/viewpoints.sfm\"",
+    "env": null,
+    "startDateTime": "2026-12-16 20:34:10.294988",
+    "endDateTime": "2026-12-16 20:34:10.402288",
+    "elapsedTime": 0.10631823539733887,
+    "hostname": "X1nDon9-LAPTOP",
+    "sessionUid": "1d80c424-f94c-11f1-882b-580205a05869",
+    "returnCode": 0,
+    "elapsedTimeStr": "0:00:00.106318"
+}

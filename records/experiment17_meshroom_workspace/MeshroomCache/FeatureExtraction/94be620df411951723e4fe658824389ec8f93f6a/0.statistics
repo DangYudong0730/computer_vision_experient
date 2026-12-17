@@ -1,0 +1,612 @@
+{
+    "fileVersion": 2.0,
+    "computer": {
+        "nbCores": 0,
+        "cpuFreq": 2200.0,
+        "ramTotal": 31.605182647705078,
+        "ramAvailable": 0,
+        "vramAvailable": 0,
+        "swapAvailable": 0,
+        "gpuMemoryTotal": "8151",
+        "gpuName": "NVIDIA GeForce RTX 5050 Laptop GPU",
+        "curves": {
+            "cpuUsage.0": [
+                0.0
+            ],
+            "cpuUsage.1": [
+                0.0
+            ],
+            "cpuUsage.2": [
+                0.0
+            ],
+            "cpuUsage.3": [
+                0.0
+            ],
+            "cpuUsage.4": [
+                0.0
+            ],
+            "cpuUsage.5": [
+                0.0
+            ],
+            "cpuUsage.6": [
+                0.0
+            ],
+            "cpuUsage.7": [
+                0.0
+            ],
+            "cpuUsage.8": [
+                0.0
+            ],
+            "cpuUsage.9": [
+                0.0
+            ],
+            "cpuUsage.10": [
+                0.0
+            ],
+            "cpuUsage.11": [
+                0.0
+            ],
+            "ramUsage": [
+                48.8
+            ],
+            "swapUsage": [
+                2.1
+            ],
+            "vramUsage": [
+                0
+            ],
+            "ioCounters.read_count": [
+                19118717
+            ],
+            "ioCounters.write_count": [
+                4641507
+            ],
+            "ioCounters.read_bytes": [
+                268510774272
+            ],
+            "ioCounters.write_bytes": [
+                130157809152
+            ],
+            "ioCounters.read_time": [
+                8038
+            ],
+            "ioCounters.write_time": [
+                2046
+            ],
+            "gpuMemoryUsed": [
+                "22"
+            ],
+            "gpuUsed": [
+                "0"
+            ],
+            "gpuTemperature": [
+                "60.19"
+            ]
+        },
+        "nvidia_smi": "C:\\WINDOWS\\system32\\nvidia-smi.exe",
+        "_isInit": true
+    },
+    "process": {
+        "duration": 0,
+        "curves": {
+            "threads.0.id": [
+                4472
+            ],
+            "threads.0.user_time": [
+                9.96875
+            ],
+            "threads.0.system_time": [
+                5.875
+            ],
+            "threads.1.id": [
+                29952
+            ],
+            "threads.1.user_time": [
+                0.0
+            ],
+            "threads.1.system_time": [
+                0.0
+            ],
+            "threads.2.id": [
+                39976
+            ],
+            "threads.2.user_time": [
+                0.0
+            ],
+            "threads.2.system_time": [
+                0.0
+            ],
+            "threads.3.id": [
+                21384
+            ],
+            "threads.3.user_time": [
+                0.0
+            ],
+            "threads.3.system_time": [
+                0.0
+            ],
+            "threads.4.id": [
+                22772
+            ],
+            "threads.4.user_time": [
+                0.0625
+            ],
+            "threads.4.system_time": [
+                0.046875
+            ],
+            "threads.5.id": [
+                14980
+            ],
+            "threads.5.user_time": [
+                0.0
+            ],
+            "threads.5.system_time": [
+                0.0
+            ],
+            "threads.6.id": [
+                16696
+            ],
+            "threads.6.user_time": [
+                0.0
+            ],
+            "threads.6.system_time": [
+                0.0
+            ],
+            "threads.7.id": [
+                34584
+            ],
+            "threads.7.user_time": [
+                0.28125
+            ],
+            "threads.7.system_time": [
+                0.609375
+            ],
+            "threads.8.id": [
+                23384
+            ],
+            "threads.8.user_time": [
+                0.0
+            ],
+            "threads.8.system_time": [
+                0.0
+            ],
+            "threads.9.id": [
+                26300
+            ],
+            "threads.9.user_time": [
+                0.0
+            ],
+            "threads.9.system_time": [
+                0.0
+            ],
+            "threads.10.id": [
+                25956
+            ],
+            "threads.10.user_time": [
+                0.0
+            ],
+            "threads.10.system_time": [
+                0.0
+            ],
+            "threads.11.id": [
+                10540
+            ],
+            "threads.11.user_time": [
+                0.0
+            ],
+            "threads.11.system_time": [
+                0.0
+            ],
+            "threads.12.id": [
+                38940
+            ],
+            "threads.12.user_time": [
+                0.03125
+            ],
+            "threads.12.system_time": [
+                0.09375
+            ],
+            "threads.13.id": [
+                34732
+            ],
+            "threads.13.user_time": [
+                0.0
+            ],
+            "threads.13.system_time": [
+                0.0
+            ],
+            "threads.14.id": [
+                40108
+            ],
+            "threads.14.user_time": [
+                0.0
+            ],
+            "threads.14.system_time": [
+                0.0
+            ],
+            "threads.15.id": [
+                32128
+            ],
+            "threads.15.user_time": [
+                0.0
+            ],
+            "threads.15.system_time": [
+                0.0
+            ],
+            "threads.16.id": [
+                7036
+            ],
+            "threads.16.user_time": [
+                0.015625
+            ],
+            "threads.16.system_time": [
+                0.0625
+            ],
+            "threads.17.id": [
+                34036
+            ],
+            "threads.17.user_time": [
+                0.0
+            ],
+            "threads.17.system_time": [
+                0.0
+            ],
+            "threads.18.id": [
+                21156
+            ],
+            "threads.18.user_time": [
+                0.0
+            ],
+            "threads.18.system_time": [
+                0.0
+            ],
+            "threads.19.id": [
+                14884
+            ],
+            "threads.19.user_time": [
+                0.0
+            ],
+            "threads.19.system_time": [
+                0.0
+            ],
+            "threads.20.id": [
+                4184
+            ],
+            "threads.20.user_time": [
+                0.0
+            ],
+            "threads.20.system_time": [
+                0.03125
+            ],
+            "threads.21.id": [
+                26304
+            ],
+            "threads.21.user_time": [
+                0.0
+            ],
+            "threads.21.system_time": [
+                0.0
+            ],
+            "threads.22.id": [
+                21268
+            ],
+            "threads.22.user_time": [
+                0.0
+            ],
+            "threads.22.system_time": [
+                0.0
+            ],
+            "threads.23.id": [
+                38512
+            ],
+            "threads.23.user_time": [
+                0.09375
+            ],
+            "threads.23.system_time": [
+                0.40625
+            ],
+            "threads.24.id": [
+                33256
+            ],
+            "threads.24.user_time": [
+                21.625
+            ],
+            "threads.24.system_time": [
+                1.734375
+            ],
+            "threads.25.id": [
+                32436
+            ],
+            "threads.25.user_time": [
+                24.96875
+            ],
+            "threads.25.system_time": [
+                7.40625
+            ],
+            "threads.26.id": [
+                27788
+            ],
+            "threads.26.user_time": [
+                0.21875
+            ],
+            "threads.26.system_time": [
+                0.953125
+            ],
+            "threads.27.id": [
+                13468
+            ],
+            "threads.27.user_time": [
+                0.0
+            ],
+            "threads.27.system_time": [
+                0.0
+            ],
+            "threads.28.id": [
+                23860
+            ],
+            "threads.28.user_time": [
+                0.0
+            ],
+            "threads.28.system_time": [
+                0.0
+            ],
+            "threads.29.id": [
+                36776
+            ],
+            "threads.29.user_time": [
+                0.1875
+            ],
+            "threads.29.system_time": [
+                0.296875
+            ],
+            "threads.30.id": [
+                32096
+            ],
+            "threads.30.user_time": [
+                0.421875
+            ],
+            "threads.30.system_time": [
+                0.5
+            ],
+            "threads.31.id": [
+                21592
+            ],
+            "threads.31.user_time": [
+                0.40625
+            ],
+            "threads.31.system_time": [
+                0.375
+            ],
+            "threads.32.id": [
+                7972
+            ],
+            "threads.32.user_time": [
+                0.34375
+            ],
+            "threads.32.system_time": [
+                0.375
+            ],
+            "threads.33.id": [
+                20700
+            ],
+            "threads.33.user_time": [
+                0.3125
+            ],
+            "threads.33.system_time": [
+                0.5
+            ],
+            "threads.34.id": [
+                22472
+            ],
+            "threads.34.user_time": [
+                0.4375
+            ],
+            "threads.34.system_time": [
+                0.671875
+            ],
+            "threads.35.id": [
+                440
+            ],
+            "threads.35.user_time": [
+                0.328125
+            ],
+            "threads.35.system_time": [
+                0.484375
+            ],
+            "threads.36.id": [
+                30396
+            ],
+            "threads.36.user_time": [
+                0.421875
+            ],
+            "threads.36.system_time": [
+                0.46875
+            ],
+            "threads.37.id": [
+                1008
+            ],
+            "threads.37.user_time": [
+                0.234375
+            ],
+            "threads.37.system_time": [
+                0.359375
+            ],
+            "threads.38.id": [
+                32800
+            ],
+            "threads.38.user_time": [
+                0.171875
+            ],
+            "threads.38.system_time": [
+                0.40625
+            ],
+            "threads.39.id": [
+                10572
+            ],
+            "threads.39.user_time": [
+                0.296875
+            ],
+            "threads.39.system_time": [
+                0.375
+            ],
+            "threads.40.id": [
+                24696
+            ],
+            "threads.40.user_time": [
+                0.359375
+            ],
+            "threads.40.system_time": [
+                0.3125
+            ],
+            "threads.41.id": [
+                38796
+            ],
+            "threads.41.user_time": [
+                0.0
+            ],
+            "threads.41.system_time": [
+                0.0
+            ],
+            "threads.42.id": [
+                18736
+            ],
+            "threads.42.user_time": [
+                0.0
+            ],
+            "threads.42.system_time": [
+                0.0
+            ],
+            "threads.43.id": [
+                27008
+            ],
+            "threads.43.user_time": [
+                0.0625
+            ],
+            "threads.43.system_time": [
+                0.125
+            ],
+            "threads.44.id": [
+                8708
+            ],
+            "threads.44.user_time": [
+                0.0625
+            ],
+            "threads.44.system_time": [
+                0.1875
+            ],
+            "threads.45.id": [
+                28496
+            ],
+            "threads.45.user_time": [
+                0.0
+            ],
+            "threads.45.system_time": [
+                0.0
+            ],
+            "threads.46.id": [
+                29252
+            ],
+            "threads.46.user_time": [
+                0.03125
+            ],
+            "threads.46.system_time": [
+                0.0
+            ],
+            "threads.47.id": [
+                9308
+            ],
+            "threads.47.user_time": [
+                0.015625
+            ],
+            "threads.47.system_time": [
+                0.0625
+            ],
+            "threads.48.id": [
+                38052
+            ],
+            "threads.48.user_time": [
+                0.0
+            ],
+            "threads.48.system_time": [
+                0.0
+            ],
+            "threads.49.id": [
+                21864
+            ],
+            "threads.49.user_time": [
+                0.0
+            ],
+            "threads.49.system_time": [
+                0.015625
+            ],
+            "threads.50.id": [
+                38316
+            ],
+            "threads.50.user_time": [
+                0.015625
+            ],
+            "threads.50.system_time": [
+                0.03125
+            ],
+            "memory_percent": [
+                1.676369013370856
+            ],
+            "memory_info.rss": [
+                568889344
+            ],
+            "memory_info.vms": [
+                397914112
+            ],
+            "memory_info.num_page_faults": [
+                506790
+            ],
+            "memory_info.peak_wset": [
+                666357760
+            ],
+            "memory_info.wset": [
+                568889344
+            ],
+            "memory_info.peak_paged_pool": [
+                1973744
+            ],
+            "memory_info.paged_pool": [
+                1703184
+            ],
+            "memory_info.peak_nonpaged_pool": [
+                319704
+            ],
+            "memory_info.nonpaged_pool": [
+                203808
+            ],
+            "memory_info.pagefile": [
+                397914112
+            ],
+            "memory_info.peak_pagefile": [
+                474628096
+            ],
+            "memory_info.private": [
+                397914112
+            ],
+            "status": [
+                "running"
+            ],
+            "num_threads": [
+                51
+            ],
+            "cpu_percent": [
+                0.0
+            ],
+            "num_ctx_switches.voluntary": [
+                2894218
+            ],
+            "num_ctx_switches.involuntary": [
+                0
+            ]
+        },
+        "openFiles": {}
+    },
+    "times": [
+        1797424296.5683126
+    ],
+    "interval": 10
+}
