@@ -16,6 +16,15 @@
 | ![Canny 检测得到的物体轮廓](records/experiment_8%28比较%20Prewitt、Sobel、LoG%20和%20Canny算子边缘检测效果%29/canny.png) | ![SIFT 关键点附近的梯度分布和描述子直方图](records/experiment_11实现详解sift_results/left01_20261209_101359_v1utpvli/07_descriptors/descriptor_example.png) |
 | 从灰度图中提取轮廓和纹理边缘。 | 观察一个关键点周围的梯度如何形成 128 维描述子。 |
 
+![同一张棋盘格照片的 SIFT 和 ORB 特征点对比](records/experiment_10%28检测出来的特征点1%29.png)
+
+*实验 10 · SIFT 与 ORB 特征点对比。左图为 SIFT，右图为 ORB，绿色圆圈标出各自检测到的关键点。*
+
+| 实验 11 · 高斯金字塔 | 实验 11 · 高斯差分（DoG）金字塔 |
+| --- | --- |
+| [![棋盘格照片在不同分辨率和模糊尺度下的高斯金字塔](records/experiment_11实现详解sift_gaussian_pyramid.png)](records/experiment_11实现详解sift_gaussian_pyramid.png) | [![相邻高斯层相减得到的 DoG 响应](records/experiment_11实现详解sift_dog_pyramid.png)](records/experiment_11实现详解sift_dog_pyramid.png) |
+| 每行对应一种分辨率，同一行从左到右逐渐增加模糊程度。 | 同一分辨率下将相邻高斯层相减，再从差分响应中寻找局部极值作为候选关键点。 |
+
 | 实验 15 · 双目视差 | 实验 16 · 棋盘格位姿 |
 | --- | --- |
 | ![双目立体匹配得到的彩色视差图](records/experiment16_最终版结果记录/03_disparity.png) | ![PnP 求解后投影到棋盘格图像上的三维坐标轴](records/experiment16_pnp位姿估计/pose_overlay.png) |
