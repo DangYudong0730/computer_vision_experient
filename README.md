@@ -1,7 +1,26 @@
 # 计算机视觉
 
 本仓库收录了 17 个传统计算机视觉课程实验。实验从图像读写、滤波和特征检测出发，逐步进入图像拼接、相机标定、位姿估计和三维重建。根目录按实验编号组织，主要使用 Python 和 OpenCV，双目重建另有 MATLAB 实现，多视角重建使用 PyCOLMAP。
-主要分为课程资料、代码实现思路、开源代码、结果记录四部分
+
+可以从[课程资料](课程资料/)和[思路介绍与报告](思路介绍与报告/)了解实验原理，再对照根目录的编号脚本和 [`records/`](records/) 中的过程图与结果。
+
+## 结果预览
+
+![实验 13 将多张重叠的街景照片拼接成全景](records/experiment13合成图像.png)
+
+*实验 13 · 多图拼接。多张有重叠区域的照片经配准与融合后，得到一张街景全景图。*
+
+| 实验 08 · Canny 边缘 | 实验 11 · SIFT 描述子 |
+| --- | --- |
+| ![Canny 检测得到的物体轮廓](records/experiment_8%28比较%20Prewitt、Sobel、LoG%20和%20Canny算子边缘检测效果%29/canny.png) | ![SIFT 关键点附近的梯度分布和描述子直方图](records/experiment_11实现详解sift_results/left01_20261209_101359_v1utpvli/07_descriptors/descriptor_example.png) |
+| 从灰度图中提取轮廓和纹理边缘。 | 观察一个关键点周围的梯度如何形成 128 维描述子。 |
+
+| 实验 15 · 双目视差 | 实验 16 · 棋盘格位姿 |
+| --- | --- |
+| ![双目立体匹配得到的彩色视差图](records/experiment16_最终版结果记录/03_disparity.png) | ![PnP 求解后投影到棋盘格图像上的三维坐标轴](records/experiment16_pnp位姿估计/pose_overlay.png) |
+| 以颜色显示左右图像间的像素视差。 | 把估计的三维坐标轴投影回原图，直观检查位姿。 |
+
+**实验 17 · 多视角重建**　可下载[稀疏点云](records/experiment17_三维重建结果/sparse_cloud.ply)、[稠密点云](records/experiment17_三维重建结果/dense_cloud.ply)和 [Poisson 网格](records/experiment17_三维重建结果/mesh_poisson.ply)，用支持 PLY 的工具查看。另有 [Meshroom 工程记录](records/experiment17_meshroom_workspace/)。
 
 ## 实验路线
 
@@ -15,6 +34,17 @@
 | 16 | PnP 位姿估计 | 使用实验 14 的标定参数与单张原始棋盘格图像，求相机与棋盘格的相对位姿，保存坐标轴叠加图和 JSON。 |
 | 17 | 多视角三维重建 | 由同一场景的多张照片提取和匹配特征，以增量式 SfM 恢复相机和稀疏点云。可选 CUDA 稠密 MVS，进一步生成稠密点云和 Poisson 网格。 |
 
+## 思路介绍与报告
+
+[`思路介绍与报告/`](思路介绍与报告/) 收录了实验指导、扫描报告和相机标定参考资料。报告链接沿用文档中的实验编号，脚本索引见上面的实验路线。
+
+| 资料 | 入口 |
+| --- | --- |
+| 实验指导 | [实验指导 PDF](思路介绍与报告/实验指导.pdf) |
+| 扫描报告 | [实验一](思路介绍与报告/实验一_扫描版.pdf)、[实验二](思路介绍与报告/实验二%20_扫描版.pdf)、[实验三](思路介绍与报告/实验三_扫描版.pdf)、[实验四](思路介绍与报告/实验四_扫描版.pdf)、[实验五](思路介绍与报告/实验五_扫描版.pdf)、[实验六](思路介绍与报告/实验六_扫描版.pdf)、[实验七](思路介绍与报告/实验七_扫描版.pdf)、[实验八](思路介绍与报告/实验八_扫描版.pdf) |
+| 标定理论 | [文献参考](思路介绍与报告/计算机视觉_实验三_标定理论文献参考.txt)与[焦距和主点说明图](思路介绍与报告/计算机视觉_实验三_标定理论问题%28fx＆fy的含义_principle的含义%29.png) |
+| 标定论文 | [英文原文](思路介绍与报告/Flexible%20Camera%20Calibration%20By%20Viewing%20a%20Plane%20From%20Unknown%20Orientations.pdf)与[中文译文](思路介绍与报告/Camera_Calibiration_Translation.pdf) |
+
 ## 目录结构
 
 编号脚本都在仓库根目录。`images/` 主要提供实验输入，也保留了部分早期输出。`records/` 按实验保存过程与结果，根目录的 `*_results/` 等路径则保留了部分脚本的运行输出。下方目录树列出全部实验脚本，以及各目录中有代表性的文件。
@@ -27,6 +57,7 @@
 | 可用于实验 17 的多视角照片 | [`dinoRing/`](images/三维重建数据集/dinoRing/) 或 [`templeRing 样例`](records/experiment17_原始数据集/) |
 | 已生成的点云、网格和重建中间文件 | [`COLMAP 结果`](records/experiment17_三维重建结果/) |
 | 按课程章节阅读的讲义 | [`课程资料/`](课程资料/) |
+| 实验报告、实验指导与标定资料 | [`思路介绍与报告/`](思路介绍与报告/) |
 
 <details>
 <summary>根目录与实验脚本</summary>
@@ -67,6 +98,7 @@
 ├── stereo_results/
 ├── stereo_result_ptrlkubi/
 ├── 课程资料/
+├── 思路介绍与报告/
 └── colmap-x64-windows-cuda/
 ```
 
@@ -162,7 +194,7 @@ records/
 </details>
 
 <details>
-<summary>课程资料、工具和本地文件</summary>
+<summary>课程资料、报告、工具和本地文件</summary>
 
 ```text
 课程资料/
@@ -179,6 +211,14 @@ records/
     ├── LICENSE
     ├── README.md
     └── 计算机视觉之三维重建篇(精简版)_课件/
+
+思路介绍与报告/
+├── 实验一_扫描版.pdf                           # 另有实验二至八的扫描报告
+├── 实验指导.pdf
+├── Camera_Calibiration_Translation.pdf
+├── Flexible Camera Calibration By Viewing a Plane From Unknown Orientations.pdf
+├── 计算机视觉_实验三_标定理论文献参考.txt
+└── 计算机视觉_实验三_标定理论问题(fx＆fy的含义_principle的含义).png
 
 colmap-x64-windows-cuda/
 ├── COLMAP.bat
@@ -232,14 +272,6 @@ python -m venv .venv
 
 稀疏阶段可以在 CPU 上运行。稠密阶段需要支持 CUDA 的 PyCOLMAP 或本机安装的完整 CUDA 版 COLMAP。仓库排除了 COLMAP 压缩包及 `onnxruntime_providers_cuda.dll`，克隆后请自行准备完整安装。没有标定尺度、基线或控制点时，多视角重建结果使用相对尺度。
 
-## 结果预览
-
-| 实验 15 · 视差图 | 实验 16 · 棋盘格位姿 |
-| --- | --- |
-| ![双目重建视差图](stereo_results/20261216_153524_9g3el77z/03_disparity.png) | ![棋盘格上的位姿坐标轴](pnp_results/left13_left_d66hnmcc/pose_overlay.png) |
-
-实验 17 的[稀疏点云](records/experiment17_三维重建结果/sparse_cloud.ply)、[稠密点云](records/experiment17_三维重建结果/dense_cloud.ply)和 [Poisson 网格](records/experiment17_三维重建结果/mesh_poisson.ply)可以下载后用支持 PLY 的工具查看。`records/experiment17_meshroom_workspace/` 另存有 Meshroom 工程记录。
-
 ## 资料与许可
 
-仓库根目录目前没有统一的许可证。课程资料、示例图像和第三方工具各自适用其来源的许可或使用条件。`课程资料/计算机视觉_北京理工大学/` 中的 MIT 许可证属于该子目录所收录的资料。
+仓库根目录目前没有统一的许可证。课程资料、参考论文、示例图像和第三方工具各自适用其来源的许可或使用条件。`课程资料/计算机视觉_北京理工大学/` 中的 MIT 许可证属于该子目录所收录的资料。

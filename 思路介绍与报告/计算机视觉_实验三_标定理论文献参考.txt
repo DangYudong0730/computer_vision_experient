@@ -1,0 +1,23 @@
+各位对标定理论感兴趣的同学可以参考：
+matlab calibration toolbox采用的方法，来自于中科院自动化所张正友老师在2000年发的一篇论文：
+A Flexible New Technique  for Camera Calibration
+这也是目前采用最广泛的方法，称为Zhang方法
+
+
+大家实验做完了请想一下：
+1. 给的fc两个值[fx, fy]物理含义是什么？
+2. principle的物理含义又是什么？
+请大家参考下之前课程ppt中，线性摄像机投影模型这部分
+
+
+
+SLAM入门之视觉里程计(6)：相机标定 张正友经典标定法详解
+https://www.cnblogs.com/wangguchangqing/p/8335131.html
+
+
+https://blog.csdn.net/zhangjunhit/article/details/89087012
+相机标定--A Flexible New Technique for Camera Calibration
+
+
+IEEE下载:
+https://ieeexplore.ieee.org/document/791289
