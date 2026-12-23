@@ -17,27 +17,182 @@
 
 ## 目录结构
 
+编号脚本都在仓库根目录。`images/` 主要提供实验输入，也保留了部分早期输出。`records/` 按实验保存过程与结果，根目录的 `*_results/` 等路径则保留了部分脚本的运行输出。下方目录树列出全部实验脚本，以及各目录中有代表性的文件。
+
+| 要找的内容 | 从这里开始 |
+| --- | --- |
+| 滤波、边缘检测和 SIFT 的示例图片 | [`images/`](images/)，可先用 `lena.jpg` |
+| 双目标定要用的棋盘格照片 | [`images/双目标定/`](images/双目标定/)，左右图分开放置 |
+| 用于双目重建或 PnP 的标定参数 | [`实验 14 的标定结果`](records/experiment14_opencv标定的参数_stereo_calibration.json) |
+| 可用于实验 17 的多视角照片 | [`dinoRing/`](images/三维重建数据集/dinoRing/) 或 [`templeRing 样例`](records/experiment17_原始数据集/) |
+| 已生成的点云、网格和重建中间文件 | [`COLMAP 结果`](records/experiment17_三维重建结果/) |
+| 按课程章节阅读的讲义 | [`课程资料/`](课程资料/) |
+
+<details>
+<summary>根目录与实验脚本</summary>
+
 ```text
 .
-├── 1_*.py … 17_*.py                      # 按编号独立运行，部分实验有多个版本
-├── experient15_matlab_stereo_reconstruction.m
-├── experient15_matlab_stereo_reconstruction.asv  # MATLAB 自动保存文件
+├── README.md
+├── .gitignore
+├── .idea/                                       # PyCharm 项目配置
+├── .vscode/                                     # VS Code 工作区配置
+├── 1_basic(install＆helloworld).py
+├── 2_grayscale＆color.py
+├── 3_MSE(MeanSquaredError)＆SNR(SignalToNoiseRatio).py
+├── 4_Image Smoothing Filtering.py
+├── 5_Image Enhancement Based on Histogram Equalization.py
+├── 6_3D-to-2D Point Projection.py
+├── 7_camera_calibration.py
+├── 7_camera_calibration(output_processed_images).py
+├── 8_Image Edge Detection(Prewitt、Sobel、LoG、Canny).py
+├── 9_harris_corner_detection(complete path).py
+├── 10_image feature point detection(SIFT＆ORB detector).py
+├── 11_In-Depth Understanding of the SIFT Operator.py
+├── 11_sift_step_by_step.py
+├── 12_stitch_two_images.py
+├── 13_stitch_multiple_images.py
+├── 14_stereo_camera_calibration.py
+├── 15_stereo_reconstruction.py                  # 使用标定参数，或输入已校正的图像对
+├── 15_lastest_stereo_reconstruction_uncalibrated.py
+├── experient15_matlab_stereo_reconstruction.m   # 实验 15 的 MATLAB 实现
+├── experient15_matlab_stereo_reconstruction.asv # MATLAB 自动保存文件
+├── 16_pnp_pose_estimation.py
+├── 16_lastest_pnp_pose_estimation_exp16 (1).py
+├── 17_experiment17_multiview_reconstruction.py
 ├── images/
-│   ├── calib/、双目标定/                 # 棋盘格左右图像与标定样例
-│   ├── 三维重建数据集/                   # 多视角输入（如 dinoRing）及部分重建结果
-│   └── 输出/、opencv_output/、season/    # 部分早期实验输出，根下还有示例图像
-├── records/                             # 按实验归档的截图、图表、标定参数和点云
-│   ├── experiment_11实现详解sift_results/ # SIFT 中间过程
-│   ├── experiment16_pnp位姿估计/         # PnP 实验记录
-│   └── experiment17_三维重建结果/        # COLMAP 点云、网格及中间结果
-├── harris_results/、pnp_results/         # 角点与位姿估计输出样例
-├── stereo_results/、stereo_result_ptrlkubi/ # 双目视差、深度与点云样例
-├── 课程资料/                             # 课件、示例图像压缩包和视频
-├── colmap-x64-windows-cuda/              # Windows COLMAP 工具文件，克隆后不含完整 CUDA 依赖
-└── .idea/、.vscode/                     # 编辑器配置
+├── records/
+├── harris_results/
+├── pnp_results/
+├── stereo_results/
+├── stereo_result_ptrlkubi/
+├── 课程资料/
+└── colmap-x64-windows-cuda/
 ```
 
-课程资料包含绪论、图像滤波与几何变换、边缘和特征点检测、尺度不变特征、图像配准、多视几何与三维重构。本目录还保留了三维重建专题课件的两份副本，其中原资料子目录附带其自身的 `README.md` 和 `LICENSE`。
+</details>
+
+<details>
+<summary>示例图像、标定数据与多视角照片</summary>
+
+```text
+images/
+├── lena.jpg                                     # 快速开始使用的图像
+├── season.jpg                                   # 灰度与颜色通道实验输入
+├── aloeL.jpg
+├── aloeR.jpg                                     # 与 aloeL.jpg 配对的双目图像
+├── sImages/                                      # 拼接样例
+├── sImages.zip
+├── calib/
+│   ├── left/                                     # 左图与部分角点、SIFT 等实验输出
+│   ├── right/                                    # 右图与部分投影结果
+│   └── C.npz
+├── 双目标定/
+│   ├── left/
+│   ├── right/
+│   └── stereo_calibration_output/               # 角点图、校正预览和标定 JSON
+├── 三维重建数据集/
+│   ├── apple/
+│   ├── cat_images/
+│   ├── dataset_monstree-master/
+│   │   ├── full/
+│   │   ├── mini3/
+│   │   └── mini6/
+│   ├── dinoRing/
+│   ├── 原始数据集/                              # templeRing 图像和附带参数
+│   └── 三维重建结果/                            # COLMAP 模型、MVS 工作区和 PLY
+├── opencv_output/                                # 灰度、RGB 和 HSV 通道图
+├── season/                                       # 颜色通道分离结果
+└── 输出/
+    └── panorama.png                              # 拼接结果
+```
+
+运行实验 17 时，建议选择 `dinoRing/` 等单个数据集目录。脚本会递归读取图片，选择上一级目录会混入其他场景的照片和已有结果。
+
+</details>
+
+<details>
+<summary>实验记录与运行输出</summary>
+
+```text
+records/
+├── experiment_2_output(单通道图像)/
+├── experiment_7(用opencv和py实现)/
+├── experiment_7(Matlab做的)/
+├── experiment_8(比较 Prewitt、Sobel、LoG 和 Canny算子边缘检测效果)/
+├── experiment_11实现详解sift_results/           # 预处理、尺度空间到描述子的分步输出
+├── experiment13合成图像.png
+├── experiment14_利用openCV库双目标定/
+│   └── run_yh8u5mf9/                             # 标定 JSON、角点图和校正预览
+├── experiment14_opencv标定的参数_stereo_calibration.json
+├── experiment14_matlab标定的参数.mat.mat
+├── experiment15_dyd)self.ply
+├── experiment15_teacher.ply
+├── experiment16_pnp位姿估计/                     # 位姿叠加图和 JSON
+├── experiment16_最终版结果记录/                 # 历史目录名，内容为双目重建结果
+├── experiment17_原始数据集/                      # templeRing 样例
+├── experiment17_meshroom_workspace/
+│   ├── 11.mg
+│   ├── 2222.mg
+│   └── MeshroomCache/
+└── experiment17_三维重建结果/
+    ├── database.db                              # SfM 特征与匹配数据
+    ├── sfm_models/                               # 增量重建生成的相机和点模型
+    ├── sparse/                                   # 选出的稀疏模型
+    ├── mvs/
+    │   ├── images/                               # 去畸变图像
+    │   ├── sparse/                               # 与去畸变图像对应的模型
+    │   └── stereo/
+    │       ├── depth_maps/
+    │       └── normal_maps/
+    ├── sparse_cloud.ply
+    ├── dense_cloud.ply
+    └── mesh_poisson.ply
+```
+
+`records/` 下还保存了各实验的独立截图和 SIFT 金字塔图表。以下目录是根目录中的运行结果样例。
+
+| 路径 | 代表性文件 |
+| --- | --- |
+| [`harris_results/`](harris_results/) | 两张图像分别使用两档阈值得到的 4 张角点图。 |
+| [`pnp_results/left13_left_d66hnmcc/`](pnp_results/left13_left_d66hnmcc/) | `pose_overlay.png` 展示投影的坐标轴，`pose_result.json` 保存位姿参数。 |
+| [`stereo_results/20261216_153524_9g3el77z/`](stereo_results/20261216_153524_9g3el77z/) | 无标定重建示例。包括特征匹配、校正图、`03_disparity.png`、`disparity_pixels.npy` 和 `point_cloud.ply`。 |
+| [`stereo_result_ptrlkubi/`](stereo_result_ptrlkubi/) | 包含 `rectification_check.png`、`disparity_color.png`、视差 `disparity_px.npy`、深度 `depth_z.npy` 和点云。 |
+
+</details>
+
+<details>
+<summary>课程资料、工具和本地文件</summary>
+
+```text
+课程资料/
+├── 1_绪论.pdf
+├── 2_图像滤波与几何变换.pdf
+├── 3_图像边缘和特征点检测.pdf
+├── 4_尺度不变的特征点检测.pdf
+├── 5_图像配准.pdf
+├── 6_多视几何与三维重构.pdf
+├── images.zip
+├── 完整程序开发的思考方法.mp4
+├── 计算机视觉之三维重建篇(精简版)_课件/
+└── 计算机视觉_北京理工大学/
+    ├── LICENSE
+    ├── README.md
+    └── 计算机视觉之三维重建篇(精简版)_课件/
+
+colmap-x64-windows-cuda/
+├── COLMAP.bat
+├── RUN_TESTS.bat
+├── bin/
+│   └── colmap.exe
+└── plugins/
+```
+
+三维重建专题的两套目录包含相同的课件。`计算机视觉_北京理工大学/` 还附有原资料的许可和说明。
+
+`14_/` 是当前本地工作区中的空目录，克隆后不会出现。`.gitignore` 排除了 `.venv/`、`colmap-x64-windows-cuda.zip` 和 `colmap-x64-windows-cuda/bin/onnxruntime_providers_cuda.dll`。
+
+</details>
 
 ## 快速开始
 
